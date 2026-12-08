@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-01T13:57:28+08:00",
+  "mode": "benchmark",
+  "experiment_id": "FTRL-014-FULL-CROSS-DEVICE-MODEL",
+  "config_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\configs\\ftrl_cross_device_model_full.yaml",
+  "config_signature": "939c0f89ffb4a80699dd9ce3fe9b162b3a3721c8d19de0c75d65b5a4e42c5d94",
+  "scope": "有限源数据块端到端读取 特征准备 哈希 FTRL 更新和预测",
+  "scan": {
+    "split": "train",
+    "source_rows_read": 1000000,
+    "source_rows_skipped_for_resume": 0,
+    "source_rows_processed": 1000000,
+    "rows_in_split": 1000000,
+    "rows_outside_split": 0,
+    "sampled_rows": 1000000,
+    "yielded_batches": 4,
+    "read_seconds": 0.6796543999998903,
+    "filter_seconds": 0.002462399998876208,
+    "prepare_seconds": 0.05854549999912706,
+    "hash_seconds": 1.6819126000018514,
+    "train_seconds": 29.78217180000047,
+    "release_seconds": 0.0007225000008475035,
+    "wall_clock_seconds": 46.35769119999986,
+    "start_rss_bytes": 158154752,
+    "peak_rss_bytes": 476286976,
+    "max_source_frame_bytes": 66000132,
+    "max_prepared_batch_bytes": 64250132,
+    "max_hash_matrix_bytes": 48999852,
+    "first_hour_code": 14102100,
+    "last_hour_code": 14102105,
+    "stopped_at_split_end": false,
+    "stopped_at_chunk_limit": true,
+    "last_resume_state": {
+      "input_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\raw\\train.gz",
+      "input_size_bytes": 1117527809,
+      "input_modified_ns": 1794659886510636300,
+      "chunksize": 250000,
+      "next_source_row": 1000000,
+      "next_chunk_index": 4,
+      "last_hour_code": 14102105
+    },
+    "processed_rows_per_second": 21571.393529624336
+  },
+  "prediction_seconds": 13.96394330000021,
+  "model_state_bytes": 16777232,
+  "feature_configuration": {
+    "base_feature_count": 22,
+    "cross_features": [
+      {
+        "name": "cross__device_model__app_id",
+        "left": "device_model",
+        "right": "app_id"
+      },
+      {
+        "name": "cross__device_model__site_id",
+        "left": "device_model",
+        "right": "site_id"
+      }
+    ],
+    "total_feature_count": 24,
+    "expected_nonzero_values": 24000000,
+    "actual_nonzero_values": 23999896,
+    "within_row_hash_collision_count": 104,
+    "within_row_hash_collision_rate": 4.333333333333333e-06
+  },
+  "duration_estimate": {
+    "source_seconds_per_row": 6.821167999987665e-07,
+    "train_seconds_per_sample": 3.1523352400002296e-05,
+    "prediction_seconds_per_sample": 1.396394330000021e-05,
+    "estimated_train_seconds": 1399.3931684287743,
+    "estimated_validation_seconds": 112.59980811721674,
+    "checkpoint_allowance_seconds": 120.0,
+    "estimated_total_seconds": 1655.9929765459908,
+    "estimated_total_minutes": 27.59988294243318,
+    "duration_limit_minutes": 30.0,
+    "exceeds_duration_limit": false
+  },
+  "training": {
+    "formal_training_started": false,
+    "benchmark_rows_only": true
+  }
+}

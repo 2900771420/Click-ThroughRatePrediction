@@ -1,0 +1,12 @@
+version: 1
+base_config: configs\ftrl_cross_device_model_full.yaml
+experiment_id: FTRL-019-ROLLING-VALIDATE-20141028
+time_split_config: configs\time_splits\day07_validate_20141028.yaml
+benchmark_path: reports\experiments\ftrl_019_rolling_20141028_benchmark.json
+metrics_path: reports\experiments\ftrl_019_rolling_20141028_metrics.json
+checkpoint_path: models\ftrl_019_rolling_20141028\state.npz
+resume_state_path: models\ftrl_019_rolling_20141028\resume.json
+validation_prediction_path: data\processed\ftrl_019_rolling_20141028_validation.npz
+target_train_rows: 27090199
+target_validation_rows: 5287222
+target_total_rows: 32377421

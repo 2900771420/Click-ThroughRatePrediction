@@ -1,0 +1,13 @@
+{
+  "submitted_at": "2026-12-02T23:49:00+08:00",
+  "competition": "avazu-ctr-prediction",
+  "experiment_id": "FTRL-021-FINAL-THROUGH-20141030",
+  "submission_ref": 59260878,
+  "message": "FTRL-021 full 10-day device-model crosses",
+  "submission_path": "data\\processed\\submission_ftrl_021.csv.gz",
+  "submission_sha256": "b4bbf0eed777d2e74d28f909daba0eeaa5d72083edc4aee6e96dbd7a7febe158",
+  "status": "scored",
+  "public_score": 0.39329,
+  "hard_threshold": 0.395,
+  "hard_threshold_passed": true
+}

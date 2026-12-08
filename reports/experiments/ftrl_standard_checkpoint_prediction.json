@@ -1,0 +1,16 @@
+{
+  "seconds": 104.70864659999643,
+  "row_count": 4577464,
+  "first_hour_code": 14103100,
+  "last_hour_code": 14103123,
+  "minimum_probability": 0.00024548587971416185,
+  "maximum_probability": 0.9841616904682996,
+  "mean_probability": 0.1705854019919355,
+  "submission_path": "data\\processed\\submission_ftrl_standard_checkpoint.csv.gz",
+  "submission_size_bytes": 67985913,
+  "submission_sha256": "bed3b89439dd6ab58dc17a056fa6a365eb08fd3cda0f86c47967b514ef70e2f1",
+  "ids_match_test_and_sample_during_generation": true,
+  "config_path": "configs\\ftrl_cross_device_model_full.yaml",
+  "checkpoint_path": "models\\ftrl_021_final\\state.npz",
+  "model_samples_seen": 40428967
+}

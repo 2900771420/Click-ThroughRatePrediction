@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-02T21:29:31+08:00",
+  "mode": "train",
+  "experiment_id": "FTRL-018-ROLLING-VALIDATE-20141027",
+  "config_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\configs\\ftrl_rolling_validate_20141027.yaml",
+  "config_signature": "d9d7ec49c7300a506b291b904331bc224f572f68fdeba7dd12f86e18000b34b2",
+  "benchmark_duration_estimate": {
+    "source_seconds_per_row": 8.030481999994663e-07,
+    "train_seconds_per_sample": 5.757076380000217e-05,
+    "prediction_seconds_per_sample": 2.5618455599998925e-05,
+    "estimated_train_seconds": 1671.7224672366085,
+    "estimated_validation_seconds": 134.67166296414902,
+    "checkpoint_allowance_seconds": 120.0,
+    "estimated_total_seconds": 1950.3941302007574,
+    "estimated_total_minutes": 32.50656883667929,
+    "duration_limit_minutes": 30.0,
+    "exceeds_duration_limit": true
+  },
+  "data": {
+    "train_sample_fraction": 1.0,
+    "train_sample_rows_this_run": 23865189,
+    "train_samples_seen_total": 23865189,
+    "validation_sample_fraction": 1.0,
+    "validation_sample_rows": 3225010,
+    "validation_click_rate": 0.18159416559948652
+  },
+  "validation_metrics": {
+    "log_loss": 0.4092577423081808,
+    "roc_auc": 0.7523652582279565
+  },
+  "feature_configuration": {
+    "base_feature_count": 22,
+    "cross_features": [
+      {
+        "name": "cross__device_model__app_id",
+        "left": "device_model",
+        "right": "app_id"
+      },
+      {
+        "name": "cross__device_model__site_id",
+        "left": "device_model",
+        "right": "site_id"
+      }
+    ],
+    "historical_features": [],
+    "total_feature_count": 24,
+    "new_nonzero_values_per_row": 2,
+    "training_expected_nonzero_values": 572764536,
+    "training_actual_nonzero_values": 572763667,
+    "training_within_row_hash_collision_count": 869,
+    "training_within_row_hash_collision_rate": 1.5172028737477558e-06,
+    "validation_expected_nonzero_values": 77400240,
+    "validation_actual_nonzero_values": 77400143
+  },
+  "historical_runtime": null,
+  "validation_prediction_checks": {
+    "row_count": 3225010,
+    "unique_id_count": 3225010,
+    "ids_are_unique": true,
+    "time_is_nondecreasing": true,
+    "non_finite_probability_count": 0,
+    "minimum_probability": 4.067278006961453e-05,
+    "maximum_probability": 0.9889440689562755,
+    "mean_probability": 0.17947877564649534
+  },
+  "unknown_category_handling": {
+    "method": "stable_feature_hashing_without_vocabulary",
+    "effective_unknown_cells": 0,
+    "effective_unknown_ratio": 0.0,
+    "interpretation": "所有类别值均直接映射到固定哈希空间 零比例不表示验证日没有新类别"
+  },
+  "resources": {
+    "historical_store_preparation_seconds": 0.0,
+    "training_seconds": 1232.5756250000013,
+    "validation_seconds": 68.39601500000026,
+    "total_seconds": 1300.9716400000016,
+    "training_stream": {
+      "split": "train",
+      "source_rows_read": 24250000,
+      "source_rows_skipped_for_resume": 0,
+      "source_rows_processed": 24000000,
+      "rows_in_split": 23865189,
+      "rows_outside_split": 134811,
+      "sampled_rows": 23865189,
+      "yielded_batches": 96,
+      "read_seconds": 19.695959600005153,
+      "filter_seconds": 0.07286620000922994,
+      "prepare_seconds": 1.6458938000105263,
+      "hash_seconds": 56.85881850000442,
+      "train_seconds": 1150.8038802000065,
+      "release_seconds": 0.0188477999981842,
+      "wall_clock_seconds": 1232.0595257000004,
+      "start_rss_bytes": 159956992,
+      "peak_rss_bytes": 517713920,
+      "max_source_frame_bytes": 66000132,
+      "max_prepared_batch_bytes": 64250132,
+      "max_hash_matrix_bytes": 49000004,
+      "first_hour_code": 14102100,
+      "last_hour_code": 14102704,
+      "stopped_at_split_end": true,
+      "stopped_at_chunk_limit": false,
+      "last_resume_state": {
+        "input_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\raw\\train.gz",
+        "input_size_bytes": 1117527809,
+        "input_modified_ns": 1794659886510636300,
+        "chunksize": 250000,
+        "next_source_row": 24000000,
+        "next_chunk_index": 96,
+        "last_hour_code": 14102701
+      },
+      "processed_rows_per_second": 19479.578299079574
+    },
+    "validation_stream": {
+      "split": "validation",
+      "source_rows_read": 27500000,
+      "source_rows_skipped_for_resume": 0,
+      "source_rows_processed": 27250000,
+      "rows_in_split": 3225010,
+      "rows_outside_split": 24024990,
+      "sampled_rows": 3225010,
+      "yielded_batches": 14,
+      "read_seconds": 17.86973379999654,
+      "filter_seconds": 0.08361279999917315,
+      "prepare_seconds": 0.22533930000099645,
+      "hash_seconds": 5.704779800000324,
+      "train_seconds": 41.363753599998745,
+      "release_seconds": 0.0023743000001559267,
+      "wall_clock_seconds": 65.29590070000086,
+      "start_rss_bytes": 253337600,
+      "peak_rss_bytes": 602542080,
+      "max_source_frame_bytes": 66000132,
+      "max_prepared_batch_bytes": 66250132,
+      "max_hash_matrix_bytes": 48999988,
+      "first_hour_code": 14102100,
+      "last_hour_code": 14102803,
+      "stopped_at_split_end": true,
+      "stopped_at_chunk_limit": false,
+      "last_resume_state": {
+        "input_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\raw\\train.gz",
+        "input_size_bytes": 1117527809,
+        "input_modified_ns": 1794659886510636300,
+        "chunksize": 250000,
+        "next_source_row": 27250000,
+        "next_chunk_index": 109,
+        "last_hour_code": 14102801
+      },
+      "processed_rows_per_second": 417330.94586134783
+    },
+    "model_state_bytes": 16777232
+  },
+  "artifacts": {
+    "checkpoint_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_018_rolling_20141027\\state.npz",
+    "resume_state_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_018_rolling_20141027\\resume.json",
+    "validation_prediction_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\processed\\ftrl_018_rolling_20141027_validation.npz",
+    "validation_prediction_size_bytes": 48518921,
+    "historical_store_path": null,
+    "leakage_audit_path": null
+  }
+}

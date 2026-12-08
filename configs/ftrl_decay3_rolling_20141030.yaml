@@ -1,0 +1,13 @@
+version: 1
+base_config: configs\ftrl_cross_device_model_full.yaml
+experiment_id: FTRL-026-DECAY3-ROLLING-20141030
+benchmark_path: reports\experiments\ftrl_026_decay3_rolling_20141030_benchmark.json
+metrics_path: reports\experiments\ftrl_026_decay3_rolling_20141030_metrics.json
+checkpoint_path: models\ftrl_026_decay3_rolling_20141030\state.npz
+resume_state_path: models\ftrl_026_decay3_rolling_20141030\resume.json
+validation_prediction_path: data\processed\ftrl_026_decay3_rolling_20141030_validation.npz
+training_epochs: 3
+alpha_decay: 0.85
+initial_completed_epochs: 1
+initial_checkpoint_path: models\ftrl_014_cross_device_model_full\state.npz
+initial_model_samples_seen: 36210029

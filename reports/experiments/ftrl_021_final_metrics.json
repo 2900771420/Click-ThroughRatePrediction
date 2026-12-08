@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-02T23:45:22+08:00",
+  "mode": "final_train_and_predict",
+  "experiment_id": "FTRL-021-FINAL-THROUGH-20141030",
+  "config_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\configs\\ftrl_final_submission.yaml",
+  "config_signature": "5d085c9cebaeedfa2bd57c276d6d2047e61ee3ac827670e357e7f1e1ab2ec7cb",
+  "benchmark_duration_estimate": {
+    "source_read_seconds": 27.47255116613846,
+    "incremental_update_seconds": 127.66479706246109,
+    "test_prediction_seconds": 69.89663387178791,
+    "historical_scan_allowance_seconds": 240.0,
+    "checkpoint_allowance_seconds": 60.0,
+    "submission_allowance_seconds": 120.0,
+    "safety_factor": 1.2,
+    "estimated_total_seconds": 774.0407785204649,
+    "estimated_total_minutes": 12.900679642007749,
+    "duration_limit_minutes": 30.0,
+    "exceeds_duration_limit": false
+  },
+  "base_model": {
+    "experiment_id": "FTRL-014-FULL-CROSS-DEVICE-MODEL",
+    "config_signature": "939c0f89ffb4a80699dd9ce3fe9b162b3a3721c8d19de0c75d65b5a4e42c5d94",
+    "samples_seen": 36210029,
+    "trained_through_hour_code": 14102923
+  },
+  "incremental_equivalence": {
+    "passed": true,
+    "reason": "同一 FTRL 状态 参数 特征 哈希和样本顺序下严格追加 10 月 30 日 等价于从头顺序训练十天",
+    "exact_update_source_row": 36210029,
+    "base_resume_source_row_intentionally_ignored": true
+  },
+  "historical_state": {
+    "generated_at": "2026-12-02T23:40:56+08:00",
+    "passed": true,
+    "used_by_model": false,
+    "purpose": "保留截至 2014-10-30 的曝光和点击状态供后续严格历史特征实验复用",
+    "checks": {
+      "total_rows_match": true,
+      "days_match": true,
+      "exposure_totals_match": true,
+      "click_totals_match": true
+    },
+    "summary": {
+      "days": [
+        141021,
+        141022,
+        141023,
+        141024,
+        141025,
+        141026,
+        141027,
+        141028,
+        141029,
+        141030
+      ],
+      "daily_rows": {
+        "141021": 4122995,
+        "141022": 5337126,
+        "141023": 3870752,
+        "141024": 3335302,
+        "141025": 3363122,
+        "141026": 3835892,
+        "141027": 3225010,
+        "141028": 5287222,
+        "141029": 3832608,
+        "141030": 4218938
+      },
+      "daily_total_clicks": {
+        "141021": 718218,
+        "141022": 838820,
+        "141023": 705211,
+        "141024": 582730,
+        "141025": 613440,
+        "141026": 702156,
+        "141027": 585643,
+        "141028": 804622,
+        "141029": 600041,
+        "141030": 714185
+      },
+      "category_entries_by_feature": {
+        "site_id": 30004,
+        "app_id": 35359,
+        "device_model": 56761,
+        "C14": 10277
+      }
+    },
+    "total_rows": 40428967,
+    "store_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_021_final\\historical_store_through_20141030.joblib",
+    "cache_hit": false,
+    "preparation_seconds": 27.478011600000173
+  },
+  "training": {
+    "seconds": 158.30891210000118,
+    "stream": {
+      "split": "train",
+      "source_rows_read": 40428967,
+      "source_rows_skipped_for_resume": 36210029,
+      "source_rows_processed": 4218938,
+      "rows_in_split": 4218938,
+      "rows_outside_split": 0,
+      "sampled_rows": 4218938,
+      "yielded_batches": 18,
+      "read_seconds": 27.03010810003616,
+      "filter_seconds": 0.010678300001018215,
+      "prepare_seconds": 0.28815820001182146,
+      "hash_seconds": 7.667636600017431,
+      "train_seconds": 121.184547199995,
+      "release_seconds": 0.0028393000065989327,
+      "wall_clock_seconds": 157.78299019999758,
+      "start_rss_bytes": 254562304,
+      "peak_rss_bytes": 557400064,
+      "max_source_frame_bytes": 66000132,
+      "max_prepared_batch_bytes": 64250132,
+      "max_hash_matrix_bytes": 48999996,
+      "first_hour_code": 14103000,
+      "last_hour_code": 14103023,
+      "stopped_at_split_end": false,
+      "stopped_at_chunk_limit": false,
+      "last_resume_state": {
+        "input_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\raw\\train.gz",
+        "input_size_bytes": 1117527809,
+        "input_modified_ns": 1794659886510636300,
+        "chunksize": 250000,
+        "next_source_row": 40428967,
+        "next_chunk_index": 162,
+        "last_hour_code": 14103023
+      },
+      "processed_rows_per_second": 26738.864529391234
+    },
+    "samples_seen": 40428967,
+    "expected_nonzero_values": 101254512,
+    "actual_nonzero_values": 101254442,
+    "model_state_bytes": 16777232
+  },
+  "prediction": {
+    "seconds": 104.04710259999774,
+    "row_count": 4577464,
+    "first_hour_code": 14103100,
+    "last_hour_code": 14103123,
+    "minimum_probability": 0.00024548587971416185,
+    "maximum_probability": 0.9841616904682996,
+    "mean_probability": 0.1705854019919355,
+    "submission_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\processed\\submission_ftrl_021.csv.gz",
+    "submission_size_bytes": 67985897,
+    "submission_sha256": "b4bbf0eed777d2e74d28f909daba0eeaa5d72083edc4aee6e96dbd7a7febe158",
+    "ids_match_test_and_sample_during_generation": true
+  },
+  "submission_audit": {
+    "passed": true,
+    "columns": [
+      "id",
+      "click"
+    ],
+    "row_count": 4577464,
+    "id_order_matches_sample_submission": true,
+    "non_finite_probability_count": 0,
+    "out_of_range_probability_count": 0,
+    "minimum_probability": 0.0002454859,
+    "maximum_probability": 0.9841616905,
+    "mean_probability": 0.1705854019919766,
+    "gzip_read_succeeded": true,
+    "submission_size_bytes": 67985897,
+    "submission_sha256": "b4bbf0eed777d2e74d28f909daba0eeaa5d72083edc4aee6e96dbd7a7febe158"
+  },
+  "resources": {
+    "pipeline_seconds": 294.14738729999954,
+    "model_state_bytes": 16777232
+  },
+  "artifacts": {
+    "checkpoint_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_021_final\\state.npz",
+    "resume_state_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_021_final\\resume.json",
+    "historical_store_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_021_final\\historical_store_through_20141030.joblib",
+    "submission_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\processed\\submission_ftrl_021.csv.gz"
+  }
+}

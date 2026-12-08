@@ -1,0 +1,16 @@
+{
+  "seconds": 104.27495379999891,
+  "row_count": 4577464,
+  "first_hour_code": 14103100,
+  "last_hour_code": 14103123,
+  "minimum_probability": 0.00024241084461727323,
+  "maximum_probability": 0.9790515512774923,
+  "mean_probability": 0.16968541246871321,
+  "submission_path": "data\\processed\\submission_ftrl_decay3_checkpoint.csv.gz",
+  "submission_size_bytes": 68116065,
+  "submission_sha256": "6f0d52cc0d21b105e9067dc5d1f32880b73f410d913ecd9b48ce01f57cf9bd73",
+  "ids_match_test_and_sample_during_generation": true,
+  "config_path": "configs\\ftrl_decay3_rolling_20141030.yaml",
+  "checkpoint_path": "models\\ftrl_026_decay3_rolling_20141030\\state.npz",
+  "model_samples_seen": 108630087
+}

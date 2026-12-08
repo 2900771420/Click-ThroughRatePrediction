@@ -1,0 +1,15 @@
+version: 1
+base_config: configs\ftrl_full_alpha010.yaml
+experiment_id: FTRL-014-FULL-CROSS-DEVICE-MODEL
+benchmark_path: reports\experiments\ftrl_014_cross_device_model_full_benchmark.json
+metrics_path: reports\experiments\ftrl_014_cross_device_model_full_metrics.json
+checkpoint_path: models\ftrl_014_cross_device_model_full\state.npz
+resume_state_path: models\ftrl_014_cross_device_model_full\resume.json
+validation_prediction_path: data\processed\ftrl_014_cross_device_model_full_validation.npz
+cross_features:
+  - name: cross__device_model__app_id
+    left: device_model
+    right: app_id
+  - name: cross__device_model__site_id
+    left: device_model
+    right: site_id

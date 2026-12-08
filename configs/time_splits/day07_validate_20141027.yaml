@@ -1,0 +1,12 @@
+version: 1
+input_path: data\raw\train.gz
+strategy: rolling_complete_calendar_day
+time_column: hour
+target_column: click
+input_must_be_time_sorted: true
+train:
+  start_inclusive: '2014-10-21T00:00:00'
+  end_exclusive: '2014-10-27T00:00:00'
+validation:
+  start_inclusive: '2014-10-27T00:00:00'
+  end_exclusive: '2014-10-28T00:00:00'

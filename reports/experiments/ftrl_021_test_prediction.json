@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-02T23:45:22+08:00",
+  "experiment_id": "FTRL-021-FINAL-THROUGH-20141030",
+  "config_signature": "5d085c9cebaeedfa2bd57c276d6d2047e61ee3ac827670e357e7f1e1ab2ec7cb",
+  "generation": {
+    "seconds": 104.04710259999774,
+    "row_count": 4577464,
+    "first_hour_code": 14103100,
+    "last_hour_code": 14103123,
+    "minimum_probability": 0.00024548587971416185,
+    "maximum_probability": 0.9841616904682996,
+    "mean_probability": 0.1705854019919355,
+    "submission_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\data\\processed\\submission_ftrl_021.csv.gz",
+    "submission_size_bytes": 67985897,
+    "submission_sha256": "b4bbf0eed777d2e74d28f909daba0eeaa5d72083edc4aee6e96dbd7a7febe158",
+    "ids_match_test_and_sample_during_generation": true
+  },
+  "audit": {
+    "passed": true,
+    "columns": [
+      "id",
+      "click"
+    ],
+    "row_count": 4577464,
+    "id_order_matches_sample_submission": true,
+    "non_finite_probability_count": 0,
+    "out_of_range_probability_count": 0,
+    "minimum_probability": 0.0002454859,
+    "maximum_probability": 0.9841616905,
+    "mean_probability": 0.1705854019919766,
+    "gzip_read_succeeded": true,
+    "submission_size_bytes": 67985897,
+    "submission_sha256": "b4bbf0eed777d2e74d28f909daba0eeaa5d72083edc4aee6e96dbd7a7febe158"
+  }
+}

@@ -1,0 +1,53 @@
+version: 1
+experiment_id: FTRL-009-FULL-ALPHA010
+input_path: data\raw\train.gz
+time_split_config: configs\time_split.yaml
+benchmark_path: reports\experiments\ftrl_009_full_alpha010_benchmark.json
+metrics_path: reports\experiments\ftrl_009_full_alpha010_metrics.json
+checkpoint_path: models\ftrl_009_full_alpha010\state.npz
+resume_state_path: models\ftrl_009_full_alpha010\resume.json
+validation_prediction_path: data\processed\ftrl_009_full_alpha010_validation.npz
+chunksize: 250000
+random_seed: 20261114
+train_sample_fraction: 1.0
+validation_sample_fraction: 1.0
+hash_dimension: 1048576
+benchmark_source_chunks: 4
+target_train_rows: 36210029
+target_validation_rows: 4218938
+target_total_rows: 40428967
+duration_limit_minutes: 30
+estimate_safety_factor: 1.2
+checkpoint_interval_batches: 20
+checkpoint_allowance_seconds: 120
+features:
+  - hour_of_day
+  - C1
+  - banner_pos
+  - site_id
+  - site_domain
+  - site_category
+  - app_id
+  - app_domain
+  - app_category
+  - device_id
+  - device_ip
+  - device_model
+  - device_type
+  - device_conn_type
+  - C14
+  - C15
+  - C16
+  - C17
+  - C18
+  - C19
+  - C20
+  - C21
+ftrl:
+  alpha: 0.1
+  beta: 1.0
+  l1: 1.0
+  l2: 1.0
+  fit_intercept: true
+  probability_clip: 0.0000001
+  state_dtype: float64

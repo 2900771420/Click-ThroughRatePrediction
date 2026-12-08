@@ -1,0 +1,80 @@
+version: 1
+experiment_id: FTRL-021-FINAL-THROUGH-20141030
+base_candidate_config_path: configs\ftrl_cross_device_model_full.yaml
+base_metrics_path: reports\experiments\ftrl_014_cross_device_model_full_metrics.json
+base_checkpoint_path: models\ftrl_014_cross_device_model_full\state.npz
+base_resume_state_path: models\ftrl_014_cross_device_model_full\resume.json
+input_path: data\raw\train.gz
+test_path: data\raw\test.gz
+sample_submission_path: data\raw\sampleSubmission.gz
+update_time_split_config: configs\time_splits\day08_final_update_20141030.yaml
+history_time_split_config: configs\time_splits\day08_final_history_through_20141030.yaml
+benchmark_path: reports\experiments\ftrl_021_final_benchmark.json
+metrics_path: reports\experiments\ftrl_021_final_metrics.json
+prediction_metrics_path: reports\experiments\ftrl_021_test_prediction.json
+checkpoint_path: models\ftrl_021_final\state.npz
+resume_state_path: models\ftrl_021_final\resume.json
+submission_path: data\processed\submission_ftrl_021.csv.gz
+historical_store_path: models\ftrl_021_final\historical_store_through_20141030.joblib
+historical_state_audit_path: reports\experiments\ftrl_021_historical_state_audit.json
+historical_store_columns:
+  - site_id
+  - app_id
+  - device_model
+  - C14
+chunksize: 250000
+random_seed: 20261114
+hash_dimension: 1048576
+features:
+  - hour_of_day
+  - C1
+  - banner_pos
+  - site_id
+  - site_domain
+  - site_category
+  - app_id
+  - app_domain
+  - app_category
+  - device_id
+  - device_ip
+  - device_model
+  - device_type
+  - device_conn_type
+  - C14
+  - C15
+  - C16
+  - C17
+  - C18
+  - C19
+  - C20
+  - C21
+cross_features:
+  - name: cross__device_model__app_id
+    left: device_model
+    right: app_id
+  - name: cross__device_model__site_id
+    left: device_model
+    right: site_id
+ftrl:
+  alpha: 0.1
+  beta: 1.0
+  l1: 1.0
+  l2: 1.0
+  fit_intercept: true
+  probability_clip: 0.0000001
+  state_dtype: float64
+base_train_rows: 36210029
+update_train_rows: 4218938
+final_train_rows: 40428967
+test_rows: 4577464
+base_last_hour_code: 14102923
+benchmark_source_chunks: 4
+benchmark_test_chunks: 2
+historical_scan_allowance_seconds: 240
+checkpoint_interval_batches: 5
+duration_limit_minutes: 30
+estimate_safety_factor: 1.2
+checkpoint_allowance_seconds: 60
+submission_allowance_seconds: 120
+kaggle_competition: avazu-ctr-prediction
+kaggle_message: FTRL-021 full 10-day device-model crosses

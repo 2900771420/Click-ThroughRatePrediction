@@ -1,0 +1,38 @@
+version: 1
+input_path: data\raw\train.gz
+strategy: last_complete_calendar_day
+time_column: hour
+target_column: click
+input_must_be_time_sorted: true
+train:
+  start_inclusive: '2014-10-21T00:00:00'
+  end_exclusive: '2014-10-30T00:00:00'
+validation:
+  start_inclusive: '2014-10-30T00:00:00'
+  end_exclusive: '2014-10-31T00:00:00'
+random_reference:
+  seed: 20261114
+  validation_fraction: 0.10435433584043836
+  method: stable_id_hash_splitmix64
+category_novelty_columns:
+- C1
+- banner_pos
+- site_id
+- site_domain
+- site_category
+- app_id
+- app_domain
+- app_category
+- device_id
+- device_ip
+- device_model
+- device_type
+- device_conn_type
+- C14
+- C15
+- C16
+- C17
+- C18
+- C19
+- C20
+- C21

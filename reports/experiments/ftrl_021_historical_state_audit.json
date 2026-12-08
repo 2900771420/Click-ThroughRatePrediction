@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-02T23:40:56+08:00",
+  "passed": true,
+  "used_by_model": false,
+  "purpose": "保留截至 2014-10-30 的曝光和点击状态供后续严格历史特征实验复用",
+  "checks": {
+    "total_rows_match": true,
+    "days_match": true,
+    "exposure_totals_match": true,
+    "click_totals_match": true
+  },
+  "summary": {
+    "days": [
+      141021,
+      141022,
+      141023,
+      141024,
+      141025,
+      141026,
+      141027,
+      141028,
+      141029,
+      141030
+    ],
+    "daily_rows": {
+      "141021": 4122995,
+      "141022": 5337126,
+      "141023": 3870752,
+      "141024": 3335302,
+      "141025": 3363122,
+      "141026": 3835892,
+      "141027": 3225010,
+      "141028": 5287222,
+      "141029": 3832608,
+      "141030": 4218938
+    },
+    "daily_total_clicks": {
+      "141021": 718218,
+      "141022": 838820,
+      "141023": 705211,
+      "141024": 582730,
+      "141025": 613440,
+      "141026": 702156,
+      "141027": 585643,
+      "141028": 804622,
+      "141029": 600041,
+      "141030": 714185
+    },
+    "category_entries_by_feature": {
+      "site_id": 30004,
+      "app_id": 35359,
+      "device_model": 56761,
+      "C14": 10277
+    }
+  },
+  "total_rows": 40428967,
+  "store_path": "E:\\MachineLearning\\Click-ThroughRatePrediction\\Click-ThroughRatePrediction\\models\\ftrl_021_final\\historical_store_through_20141030.joblib",
+  "cache_hit": false,
+  "preparation_seconds": 27.478011600000173
+}
